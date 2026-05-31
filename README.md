@@ -2,7 +2,7 @@
 This project provides a solution to convert DOCX files to Markdown format. It was created to facilitate the migration of documents to more collaborative and easily editable formats.
 
 ## How to Use
-1. Clone the repository: `git clone https://github.com/rodrigogalan/convert_docx_to_markdown`
+1. Clone the repository: `git clone https://github.com/rodrigogalan/convert-docx-to-markdown`
 2. Navigate to the project directory: `cd convert_docx_to_markdown`
 3. Run the conversion script: `./convert_docx_to_markdown /path/to/your/docx/files`
 
